@@ -7,4 +7,6 @@
 ### git branch 
 ### git switch
 ### git merge
+Оценка 3 :
 ✅1. git status - проверка текущей ветки
+✅2. git log - просмотр истории коммитов

@@ -7,3 +7,5 @@
 ### git branch 
 ### git switch
 ### git merge
+✅1. git status - проверка текущей ветки
+

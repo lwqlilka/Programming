@@ -161,28 +161,92 @@
 
 
 ✅1. Переключение на ветку mybranch
+
+<img width="675" height="72" alt="image" src="https://github.com/user-attachments/assets/b1a14c3b-1aba-433d-852f-e379bc579e0a" />
+
 ✅2. Добавление функции main() в sort.c с тестовым массивом
+
+<img width="657" height="467" alt="image" src="https://github.com/user-attachments/assets/7bf98288-85bd-4cc5-a199-6655018b9004" />
+
 ✅3. git diff - анализ изменений
+
+<img width="571" height="740" alt="image" src="https://github.com/user-attachments/assets/0222da3c-cf18-4129-a6a5-6eb0b78a3c73" />
+
 ✅4. git diff --staged - проверка индексированных изменений
+
+<img width="633" height="43" alt="image" src="https://github.com/user-attachments/assets/02d07ec4-ff9c-400e-9d32-2ed9bd400b11" />
+
 ✅5. git add sort.c - индексация изменений
+
+<img width="655" height="37" alt="image" src="https://github.com/user-attachments/assets/af2d95be-611a-4f6f-b4a2-706ccf16e048" />
+
 ✅6. git diff после индексации
+
+<img width="617" height="30" alt="image" src="https://github.com/user-attachments/assets/9ed08527-8025-44cd-b100-79198b6715ca" />
+
 ✅7. git diff --staged после индексации
+
+<img width="642" height="555" alt="image" src="https://github.com/user-attachments/assets/7a0368cb-d2a5-42b8-9b3e-48e9f4ae08c4" />
+
 ✅8. Удаление числа из массива в sort.c
 ✅9. git diff после удаления
+
+<img width="702" height="317" alt="image" src="https://github.com/user-attachments/assets/717f7946-6462-45c4-a727-c3d272b9cf81" />
+
 ✅10. git diff --staged после удаления
+
+<img width="605" height="627" alt="image" src="https://github.com/user-attachments/assets/5afdbaa2-d1c1-4e9d-87b6-c04049b0837e" />
+
 ✅11. Объяснение ситуации: В индексе находятся изменения с добавлением main() функции В рабочей директории есть дополнительное изменение (удаление числа 8) Git показывает разные diff для staged и unstaged изменений
+
+
 ✅12. git status - файл sort.c присутствует дважды в выводе
+
+<img width="717" height="280" alt="image" src="https://github.com/user-attachments/assets/189c6f2b-0ce4-442b-b46b-c6fdc76454b0" />
+
 ✅13. git restore --staged sort.c - отмена индексации
+
+<img width="752" height="52" alt="image" src="https://github.com/user-attachments/assets/7f303535-0559-421b-8228-a94d6bf423bc" />
+
 ✅14. Проверка git status после отмены
+
+<img width="721" height="213" alt="image" src="https://github.com/user-attachments/assets/a2191412-36a1-4764-86bf-f84f2c935a70" />
+
 ✅15. Индексация и коммит изменений
+
+<img width="956" height="85" alt="image" src="https://github.com/user-attachments/assets/11bd69a8-d5ba-4d7d-8d04-5a2f81cdbf0b" />
+
 ✅16. Анализ журнала коммитов
+
+<img width="622" height="717" alt="image" src="https://github.com/user-attachments/assets/a5ec89ba-0b31-4a92-82ca-6805ec0b4f41" />
+
 ✅17. Добавление printf("hello git\n"); в main()
+
+
 ✅18. Проверка содержимого sort.c
+
+<img width="590" height="490" alt="image" src="https://github.com/user-attachments/assets/5ae5abdd-d956-49d4-beee-4330d5e3520f" />
+
 ✅19. git status после добавления printf
+
+<img width="862" height="256" alt="image" src="https://github.com/user-attachments/assets/be03085b-7b94-4268-9568-79894f4cd1f7" />
+
 ✅20. git restore sort.c - отмена изменений
+
+<img width="702" height="40" alt="image" src="https://github.com/user-attachments/assets/7e84122a-961d-4632-971b-8f79bc7db7b4" />
+
 ✅21. Проверка содержимого sort.c
+
+<img width="557" height="445" alt="image" src="https://github.com/user-attachments/assets/7919e867-9951-468d-8b3e-209885b110f5" />
+
 ✅22. Проверка git status
+
+<img width="1002" height="155" alt="image" src="https://github.com/user-attachments/assets/8666e3a2-6902-472b-b2f1-6c7796f5f19a" />
+
 ✅23. git push - отправка ветки на удаленный репозиторий
+
+<img width="776" height="247" alt="image" src="https://github.com/user-attachments/assets/7ec33da7-7ff9-49a5-b7b6-3cef72a6c5a7" />
+
 
 
 

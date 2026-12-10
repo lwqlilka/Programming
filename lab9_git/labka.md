@@ -249,29 +249,83 @@
 
 
 
-<<<<<<< HEAD
+
 =======
 Работа с ветками и ff-merge
 
 ✅1. Создание файла greeting.txt, индексация и коммит
+
+<img width="875" height="156" alt="image" src="https://github.com/user-attachments/assets/f8d9bb09-7339-4b18-be35-010f8b08487f" />
+
 ✅2. Добавление слова "hello", индексация и коммит
+
+<img width="888" height="120" alt="image" src="https://github.com/user-attachments/assets/98fd53fd-1895-40fd-b55d-37018178ad79" />
+
 ✅3. Создание ветки feature/uppercase
+
+<img width="791" height="81" alt="image" src="https://github.com/user-attachments/assets/22768efd-3e6c-4946-ae6e-ecc631a747c6" />
+
 ✅4. Переключение на ветку feature/uppercase
+
+
 ✅5. Проверка git status
+
+<img width="673" height="90" alt="image" src="https://github.com/user-attachments/assets/cbc5efd3-7a4a-4cef-86df-421eb2e1169b" />
+
 ✅6. Редактирование greeting.txt в верхний регистр ("HELLO")
+
+<img width="895" height="32" alt="image" src="https://github.com/user-attachments/assets/67e00d2e-fc29-4554-b502-8f418de62033" />
+
 ✅7. Добавление и коммит изменений
+
+<img width="875" height="87" alt="image" src="https://github.com/user-attachments/assets/765ff2f8-e101-4205-8196-34d5bb968c79" />
+
 ✅8. Проверка git branch
+
+<img width="577" height="93" alt="image" src="https://github.com/user-attachments/assets/a6e61680-84cf-4187-a0cd-effcd01127cf" />
+
 ✅9. git log --oneline --graph --all - просмотр графа
+
+<img width="763" height="732" alt="image" src="https://github.com/user-attachments/assets/bb3e8352-20cd-4ece-ad23-4b00f9b86ef2" />
+
 ✅10. Переключение на главную ветку
+
+<img width="997" height="112" alt="image" src="https://github.com/user-attachments/assets/e14f59e6-b43e-46a9-b198-f462061968b4" />
+
 ✅11. cat - проверка содержимого greeting.txt
+
+<img width="592" height="66" alt="image" src="https://github.com/user-attachments/assets/3e6f78af-9117-4770-97cc-27f3774e5d1a" />
+
 ✅12. Сравнение веток
+
+<img width="965" height="188" alt="image" src="https://github.com/user-attachments/assets/28cea722-0580-43f8-b87d-347e6a72f93c" />
+
 ✅13. Объединение веток с разрешением конфликта:
+
+<img width="752" height="126" alt="image" src="https://github.com/user-attachments/assets/d30b8623-5a09-4900-8ef9-69a92cd07526" />
+
 ✅14. cat - проверка содержимого после слияния
+
+<img width="735" height="65" alt="image" src="https://github.com/user-attachments/assets/fbf13f19-f43b-4621-9ca0-d73c2db8c11e" />
+
 ✅15. Удаление ветки feature/uppercase
+
+<img width="852" height="62" alt="image" src="https://github.com/user-attachments/assets/c591875b-9a62-436b-b809-862da18a06be" />
+
 ✅16. Слияние ветки mybranch в master:
+
+
 ✅17. git log --oneline --graph --all - анализ истории
+
+<img width="743" height="858" alt="image" src="https://github.com/user-attachments/assets/536c335e-24b2-4ad2-9931-4dec54dac35c" />
+
 ✅18. git push - отправка изменений на удаленный репозиторий
+
+
 ✅19. Создан и отправлен данный отчет
+
+<img width="692" height="235" alt="image" src="https://github.com/user-attachments/assets/a76d4b83-924e-488c-8778-c29d6b8ef0d0" />
+
 
 git status - Показывает текущее состояние (ветка, изменения)
 

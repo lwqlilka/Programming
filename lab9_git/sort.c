@@ -1,3 +1,4 @@
+#include <stdio.h>
 
 void bubbleSort(int arr[], int n) {
     for (int i = 0; i < n - 1; i++) {
@@ -9,4 +10,10 @@ void bubbleSort(int arr[], int n) {
             }
         }
     }
-}//gh
+}
+
+int main() {
+    int a[] = {4, 2, };
+    bubbleSort(a, 3);
+    return 0;
+}
